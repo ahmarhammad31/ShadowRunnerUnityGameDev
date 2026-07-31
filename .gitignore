@@ -1,0 +1,39 @@
+# This file tells Git which files/folders to IGNORE.
+
+# Unity temporary/cache folders
+[lL]ibrary/
+[tT]emp/
+[oO]bj/
+[bB]uild/
+[bB]uilds/
+[lL]ogs/
+[uU]ser[sS]ettings/
+[mM]emoryCaptures/
+
+# Visual Studio / C# project files (Unity regenerates these automatically)
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# OS-generated hidden files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Compressed archives (to prevent large file uploads)
+*.zip
+*.7z
+*.rar
